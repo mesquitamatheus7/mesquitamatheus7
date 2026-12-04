@@ -1,11 +1,13 @@
 # Matheus Mesquita
 
-Desenvolvo aplicações web para pequenos negócios. Trabalho com JavaScript, Node.js e MySQL.
+Tenho mais familiaridade com Python e SQL. Gosto de trabalhar com dados e estou aprendendo desenvolvimento web na prática.
 
-## Projeto em destaque
+## Projetos
+
+### [FraudGuard — trabalho de conclusão de curso](https://github.com/mesquitamatheus7/TCC)
+
+Meu TCC aborda a análise de risco de fraude no setor automotivo. A plataforma usa modelos de aprendizado de máquina em Python para avaliar registros e apresenta os resultados em um painel. Os dados são armazenados em PostgreSQL.
 
 ### [Aparu’s — agenda de barbearia](https://github.com/mesquitamatheus7/aparus-chatbot)
 
-O cliente escolhe um serviço, um profissional e um horário. A equipe recebe o pedido em uma agenda por barbeiro e pode confirmar, remarcar ou cancelar o atendimento.
-
-Implementei a verificação de horários disponíveis, o bloqueio de reservas sobrepostas e as regras de atendimento do plano mensal. A aplicação usa MySQL em produção e inclui uma demonstração que roda localmente com Node.js.
+O cliente escolhe um serviço, um barbeiro e um horário. A equipe confirma ou remarca o pedido pelo painel, e a agenda evita reservas sobrepostas. O projeto usa JavaScript, Node.js e MySQL.
